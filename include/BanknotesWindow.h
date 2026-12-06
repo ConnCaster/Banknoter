@@ -4,6 +4,8 @@
 #include <QMainWindow>
 #include <memory>
 
+#include "core/database/db_manager.h"
+
 namespace Ui {
     class BanknotesWindow;
 }
@@ -20,7 +22,7 @@ signals:
 
 private:
     std::unique_ptr<Ui::BanknotesWindow> ui_;
-
+    std::unique_ptr<database::DatabaseManager> db_manager_;
 };
 
 #endif //BANKNOTER_BANKNOTESWINDOW_H

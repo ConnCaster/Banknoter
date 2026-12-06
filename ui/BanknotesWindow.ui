@@ -6,9 +6,15 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1000</width>
+    <width>1561</width>
     <height>707</height>
    </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
   </property>
   <property name="minimumSize">
    <size>
@@ -74,7 +80,7 @@
        <number>2</number>
       </property>
       <property name="columnCount">
-       <number>5</number>
+       <number>10</number>
       </property>
       <attribute name="horizontalHeaderDefaultSectionSize">
        <number>170</number>
@@ -127,6 +133,61 @@
       </column>
       <column>
        <property name="text">
+        <string>Количество</string>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Новый столбец</string>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Состояние</string>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Описание</string>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Цена</string>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+      </column>
+      <column>
+       <property name="text">
         <string>Цена</string>
        </property>
        <property name="font">
@@ -156,7 +217,7 @@
         <string>2007</string>
        </property>
       </item>
-      <item row="0" column="4">
+      <item row="0" column="9">
        <property name="text">
         <string>100</string>
        </property>
@@ -181,7 +242,7 @@
         <string>2021</string>
        </property>
       </item>
-      <item row="1" column="4">
+      <item row="1" column="9">
        <property name="text">
         <string>86</string>
        </property>
@@ -256,7 +317,7 @@
     <rect>
      <x>0</x>
      <y>0</y>
-     <width>1000</width>
+     <width>1561</width>
      <height>27</height>
     </rect>
    </property>
